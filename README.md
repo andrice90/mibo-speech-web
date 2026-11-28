@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://mibo-speech.web.app"><strong>Try it: mibo-speech.web.app</strong></a>
   ·
-  Demo video: <a href="https://youtu.be/4Of3fia6Dxc">https://youtu.be/4Of3fia6Dxc</a>
+  Demo video: <a href="https://youtu.be/a_ofkswsXDo">https://youtu.be/a_ofkswsXDo</a>
 </p>
 
 Mibo shows a child how to make a sound, listens to their try, and cheers them on. This is the web (PWA) version, built for the **#BuildHybridAI 2026** hackathon.
